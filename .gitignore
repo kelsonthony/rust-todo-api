@@ -1,0 +1,30 @@
+# Arquivos e pastas gerados pelo Cargo
+/target/
+
+# Arquivos de build do Rust
+**/*.rs.bk
+
+# Arquivos de dependências bloqueadas
+Cargo.lock
+
+# Logs
+*.log
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários
+tmp/
+temp/
+
+# Arquivos de teste/cobertura
+coverage/
+
+.idea
+.idea/*
